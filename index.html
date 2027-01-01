@@ -17,6 +17,13 @@
         .btn-primary { background-color: #24292e; }
         .btn-secondary { background-color: #d73a49; }
         .metrics { margin-top: 30px; background: #e1f4ff; padding: 20px; border-radius: 6px; }
+        .pricing-card { background: #f8f9fa; padding: 20px; border-radius: 6px; border-left: 4px solid #24292e; margin: 20px 0; }
+        .pricing-card .price { font-size: 1.6em; font-weight: bold; color: #24292e; }
+        .pricing-card ul { margin: 10px 0 0 0; padding-left: 20px; }
+        table.econ { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95em; }
+        table.econ th, table.econ td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; }
+        table.econ th { background: #f8f9fa; color: #24292e; }
+        .note { font-size: 0.9em; color: #6a737d; font-style: italic; margin-top: 10px; }
     </style>
 </head>
 <body>
@@ -47,6 +54,32 @@
             Backend: Django | Frontend: React | Database: PostgreSQL | Deployment: Docker
         </div>
 
+        <h2>Монетизация</h2>
+        <div class="pricing-card">
+            <p class="price">400 ₽ / месяц</p>
+            <ul>
+                <li>Безлимитные ментальные карты и системы</li>
+                <li>ИИ-ассистент для автоматической сборки</li>
+                <li>Комнаты для командной работы</li>
+                <li>Публикация контента и приоритетная поддержка</li>
+            </ul>
+        </div>
+        <p>Приём платежей через ЮKassa (комиссия ~4,3% по картам, ~0,7% по СБП — план: перевести основной поток на СБП и снизить комиссию).</p>
+
+        <table class="econ">
+            <tr>
+                <th>Подписчиков</th>
+                <th>Выручка / мес</th>
+                <th>Комиссия (~4,3%)</th>
+                <th>Чистыми / мес</th>
+                <th>Чистыми / год</th>
+            </tr>
+            <tr><td>100</td><td>40 000 ₽</td><td>1 720 ₽</td><td>38 280 ₽</td><td>459 360 ₽</td></tr>
+            <tr><td>500</td><td>200 000 ₽</td><td>8 600 ₽</td><td>191 400 ₽</td><td>2 296 800 ₽</td></tr>
+            <tr><td>1 000</td><td>400 000 ₽</td><td>17 200 ₽</td><td>382 800 ₽</td><td>4 593 600 ₽</td></tr>
+        </table>
+        <p class="note">Точка безубыточности: покрытие текущих расходов (VDS + AI-токены) достигается примерно на 20–30 платных подписчиков.</p>
+
         <h2>Результаты и метрики</h2>
         <div class="metrics">
             <p><strong>Регистраций:</strong> [ВСТАВЬ ЦИФРУ, например, 50+]</p>
@@ -59,12 +92,12 @@
         <p>Нам нужно <strong>[СУММА, например, 500 000 ₽]</strong> на 3–4 месяца для масштабирования серверов, оплаты AI-токенов и запуска таргетированной рекламы.</p>
 
         <div class="cta-buttons">
-            <a href="[ССЫЛКА НА ТВОЙ САЙТ]" class="btn btn-primary">Перейти на сайт проекта</a>
-            <a href="[ССЫЛКА НА ПРИЛОЖЕНИЕ]" class="btn btn-secondary">Попробовать приложение</a>
+            <a href="https://gobenrar.com" class="btn btn-primary">Перейти на сайт проекта</a>
+            <a href="https://abnra.github.io/gobenar.github.io" class="btn btn-secondary">Попробовать приложение</a>
         </div>
 
         <p style="margin-top: 40px; font-size: 0.9em; color: #6a737d;">
-            Код проекта открыт. Репозиторий: <a href="[ССЫЛКА НА ТВОЙ РЕПОЗИТОРИЙ]" style="color: #d73a49;">github.com/твой-ник/gobenar</a>
+            Код проекта открыт. Репозиторий: <a href="https://github.com/abnra/gobenar.github.io" style="color: #d73a49;">github.com/abnra/gobenar.github.io</a>
         </p>
     </div>
 </body>
